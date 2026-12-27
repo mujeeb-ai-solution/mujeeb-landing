@@ -1,7 +1,7 @@
 /* محتوى الأمثلة التفاعلية. كل نص مكتوب كزوج: [عربي، إنجليزي]
    Demo content. Every text is a pair: [Arabic, English] */
 window.MUJEEB = {
-  whatsapp: '962785934099',
+  whatsapp: '962785394099',
 
   /* رسائل الاستفسار عن الخطط والقطاعات */
   inquiries: {
