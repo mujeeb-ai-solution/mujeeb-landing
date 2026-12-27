@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add your sitemap once the final domain is set, e.g.:
-# Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://mujeebtech.com/sitemap.xml
